@@ -114,6 +114,12 @@
 			<version>0.11.5</version>
 			<scope>runtime</scope>
 		</dependency>
+
+		<dependency>
+			<groupId>com.github.the-codeboy</groupId>
+			<artifactId>Piston4J</artifactId>
+			<version>VERSION</version>
+		</dependency>
 	</dependencies>
 
 	<build>
