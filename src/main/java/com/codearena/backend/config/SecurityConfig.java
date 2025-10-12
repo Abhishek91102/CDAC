@@ -41,8 +41,9 @@ public class SecurityConfig{
                 .authorizeHttpRequests(auth ->{
                     auth
                             .requestMatchers("/api/auth/**").permitAll()
-                            .anyRequest()
-                            .authenticated();
+                            .anyRequest().permitAll();
+//                            .anyRequest()
+//                            .authenticated();
                 })
                 .exceptionHandling(ex -> ex.authenticationEntryPoint(point))
                 .sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS));
