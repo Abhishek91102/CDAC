@@ -1,12 +1,15 @@
 package com.codearena.backend.entity;
 
+
 import com.codearena.backend.config.Auditable;
 import jakarta.persistence.Entity;
 import jakarta.persistence.ManyToOne;
+import jakarta.persistence.OneToOne;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import org.hibernate.annotations.Where;
+import org.hibernate.mapping.ToOne;
 
 import java.io.Serializable;
 
@@ -15,18 +18,14 @@ import java.io.Serializable;
 @AllArgsConstructor
 @Where(clause = "is_deleted = 0")
 @Data
-public class Mcq extends Auditable<String> implements Serializable {
-    @ManyToOne
-    private Question question;
-
-    @ManyToOne
-    private DropList correctAnswer;
-    @ManyToOne
-    private DropList optionA;
-    @ManyToOne
-    private DropList optionB;
-    @ManyToOne
-    private DropList optionC;
-    @ManyToOne
-    private DropList optionD;
+public class UserDetails extends Auditable<String> implements Serializable {
+    @OneToOne
+    private User user;
+    private String name;
+    private int userRank;
+    private String email;
+    private int totalWin;
+    private int totalLoss;
+    private int totalBattle;
+    private int highestStreak;
 }

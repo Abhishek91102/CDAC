@@ -15,12 +15,5 @@ import java.util.Optional;
 public interface UserRepository extends JpaRepository<User,String>, JpaSpecificationExecutor<User> {
     Optional<User> findByUsername(String username);
 
-    @Modifying
-    @Transactional
-    @Query("UPDATE User c SET c.isDeleted = true WHERE c.id = :id")
-    String markAsDeleted(String id);
-
-    Optional<User> findByEmail(String email);
-    boolean existsByEmail(String email);
 }
 

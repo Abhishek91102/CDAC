@@ -23,12 +23,8 @@ import java.util.List;
 @Where(clause = "is_deleted = 0")
 @Data
 public class User extends Auditable<String> implements Serializable, UserDetails {
-    private String name;
     private String username;
     private String password;
-    private String email;
-
-
     @ManyToOne
     private Role role;
 

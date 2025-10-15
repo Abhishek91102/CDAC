@@ -2,9 +2,9 @@ package com.codearena.backend.entity;
 
 import com.codearena.backend.config.Auditable;
 import jakarta.persistence.Entity;
+import jakarta.persistence.ManyToMany;
 import jakarta.persistence.ManyToOne;
 import lombok.AllArgsConstructor;
-import lombok.Data;
 import lombok.NoArgsConstructor;
 import org.hibernate.annotations.Where;
 
@@ -14,11 +14,8 @@ import java.io.Serializable;
 @NoArgsConstructor
 @AllArgsConstructor
 @Where(clause = "is_deleted = 0")
-@Data
-public class Question extends Auditable<String> implements Serializable {
-    private String title;
-    private String description;
+public class CodingQuestionTags extends Auditable<String> implements Serializable {
     @ManyToOne
-    private DropList questionType;
-    private String constraints;
+    private CodingQuestion codingQuestion;
+    private String  name;
 }
