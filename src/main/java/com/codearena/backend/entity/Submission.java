@@ -5,6 +5,7 @@ import com.codearena.backend.config.Auditable;
 import com.codearena.backend.utils.constant.SubmissionStatus;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
+import lombok.Data;
 import lombok.NoArgsConstructor;
 import org.hibernate.annotations.Where;
 
@@ -15,6 +16,7 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Where(clause = "is_deleted = 0")
+@Data
 public class Submission extends Auditable<String> implements Serializable {
 
     @ManyToOne

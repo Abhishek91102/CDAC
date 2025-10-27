@@ -4,6 +4,7 @@ package com.codearena.backend.entity;
 import com.codearena.backend.config.Auditable;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
+import lombok.Data;
 import lombok.NoArgsConstructor;
 import org.hibernate.annotations.Where;
 
@@ -14,6 +15,7 @@ import java.io.Serializable;
 @NoArgsConstructor
 @AllArgsConstructor
 @Where(clause = "is_deleted = 0")
+@Data
 public class TestResult extends Auditable<String> implements Serializable {
 
     @ManyToOne

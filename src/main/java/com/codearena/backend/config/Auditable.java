@@ -36,8 +36,8 @@ public abstract class Auditable<U> {
     @LastModifiedDate
     @Temporal(TIMESTAMP)
     protected Date lastModifiedDate;
-
-    protected boolean isDeleted = false;
+    @Column(nullable = false,columnDefinition = "BOOLEAN DEFAULT FALSE")
+    private boolean isDeleted = false;
 
 }
 
