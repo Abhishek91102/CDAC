@@ -1,0 +1,53 @@
+[
+  {
+    "title": "Print Hello World",
+    "description": "Write a program that prints 'Hello World' to the console.",
+    "inputFormat": "No input",
+    "outputFormat": "Hello World",
+    "constraints": "None",
+    "difficulty": "EASY",
+    "points": 10,
+    "timeLimit": 1.0,
+    "memoryLimit": 128,
+    "starterCode": "print('')  # Fill in your code here",
+    "tags": ["Basics", "Introduction"],
+    "testCases": [
+      {
+        "inputData": "",
+        "expectedOutput": "Hello World",
+        "isSample": true,
+        "orderIndex": 1,
+        "explanation": "Basic Hello World output"
+      }
+    ]
+  },
+  {
+    "title": "Sum of Two Numbers",
+    "description": "Read two integers and print their sum.",
+    "inputFormat": "Two integers separated by space.",
+    "outputFormat": "A single integer, the sum.",
+    "constraints": "1 <= a,b <= 10^6",
+    "difficulty": "EASY",
+    "points": 20,
+    "timeLimit": 1.0,
+    "memoryLimit": 128,
+    "starterCode": "a, b = map(int, input().split())\n# Your code here",
+    "tags": ["Math", "Basics"],
+    "testCases": [
+      {
+        "inputData": "3 4",
+        "expectedOutput": "7",
+        "isSample": true,
+        "orderIndex": 1,
+        "explanation": "3 + 4 = 7"
+      },
+      {
+        "inputData": "10 15",
+        "expectedOutput": "25",
+        "isSample": false,
+        "orderIndex": 2,
+        "explanation": "10 + 15 = 25"
+      }
+    ]
+  }
+]

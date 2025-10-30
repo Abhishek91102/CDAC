@@ -2,8 +2,6 @@ package com.codearena.backend.entity;
 
 import com.codearena.backend.config.Auditable;
 import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
 import jakarta.persistence.ManyToOne;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -27,6 +25,5 @@ public class MatchResult extends Auditable<String>  implements Serializable {
     private int score;          // total points
     private long totalTime;     // total time taken
     private boolean winner;     // true if this user won
-
 }
 

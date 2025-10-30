@@ -4,7 +4,6 @@ package com.codearena.backend.controller;
 import com.codearena.backend.dto.RoomRequestDTO;
 import com.codearena.backend.dto.RoomResponseDTO;
 import com.codearena.backend.dto.StandardResponse;
-import com.codearena.backend.entity.Room;
 import com.codearena.backend.service.RoomService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
