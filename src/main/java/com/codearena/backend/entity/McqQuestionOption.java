@@ -18,12 +18,10 @@ import java.io.Serializable;
 @AllArgsConstructor
 @Where(clause = "is_deleted = 0")
 @Data
-public class McqQuestionTags extends Auditable<String> implements Serializable {
+public class McqQuestionOption extends Auditable<String> implements Serializable {
 
     private String optionText;
-
     private boolean isCorrect;
-
     @ManyToOne
-    private MCQQuestion mcqQuestion;
+    private McqQuestion mcqQuestion;
 }

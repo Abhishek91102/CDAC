@@ -16,17 +16,14 @@ import java.io.Serializable;
 @AllArgsConstructor
 @Where(clause = "is_deleted = 0")
 @Data
-public class MCQQuestion extends Auditable<String> implements Serializable {
+public class McqQuestion extends Auditable<String> implements Serializable {
 
     private String title;
     private String description;
     @Enumerated(EnumType.STRING)
     private Difficulty difficulty;
-
     private int points;
-
     // ✅ Time limit to answer (in seconds)
     private int timeLimit;
-
 }
 

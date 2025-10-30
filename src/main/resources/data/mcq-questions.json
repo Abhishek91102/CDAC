@@ -1,0 +1,28 @@
+[
+  {
+    "title": "What is the size of int in Java?",
+    "description": "Choose the correct size for the int data type in Java.",
+    "difficulty": "EASY",
+    "points": 5,
+    "timeLimit": 30,
+    "options": [
+      { "optionText": "16 bits", "isCorrect": false },
+      { "optionText": "32 bits", "isCorrect": true },
+      { "optionText": "64 bits", "isCorrect": false },
+      { "optionText": "Depends on OS", "isCorrect": false }
+    ]
+  },
+  {
+    "title": "Which of the following is not a Java feature?",
+    "description": "Identify the incorrect statement.",
+    "difficulty": "MEDIUM",
+    "points": 10,
+    "timeLimit": 45,
+    "options": [
+      { "optionText": "Object-oriented", "isCorrect": false },
+      { "optionText": "Use of pointers", "isCorrect": true },
+      { "optionText": "Portable", "isCorrect": false },
+      { "optionText": "Dynamic and Extensible", "isCorrect": false }
+    ]
+  }
+]
