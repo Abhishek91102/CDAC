@@ -23,7 +23,7 @@ public class AuthController {
     }
     @PostMapping("/login")
     public ResponseEntity<?> login(@RequestBody LoginRequestDTO request) {
-        System.out.println("called");
+
         return ResponseEntity.ok(userService.login(request));
     }
 }

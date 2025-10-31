@@ -4,6 +4,9 @@ import com.codearena.backend.dto.AuthResponse;
 import com.codearena.backend.dto.LoginRequestDTO;
 import com.codearena.backend.dto.SignupRequestDTO;
 import com.codearena.backend.entity.User;
+import com.codearena.backend.exception.BadRequestException;
+import com.codearena.backend.exception.InvalidCredentialsException;
+import com.codearena.backend.exception.ResourceAlreadyExistsException;
 import com.codearena.backend.repository.RoleRepository;
 import com.codearena.backend.repository.UserRepository;
 import com.codearena.backend.service.UserService;
@@ -33,11 +36,9 @@ public class UserServiceImpl implements UserService {
     @Override
     public AuthResponse login(LoginRequestDTO request) {
         User user = userRepository.findByUsername(request.getEmail())
-                .orElseThrow(() -> new IllegalArgumentException("Invalid credentials"));
+                .orElseThrow(() -> new InvalidCredentialsException("Invalid credentials"));
 
-        if (!passwordEncoder.matches(request.getPassword(), user.getPassword())) {
-            throw new IllegalArgumentException("Invalid credentials");
-        }
+
         UserDetails userDetails = userDetailsService.loadUserByUsername(request.getEmail());
 
         String jwtToken = helper.generateToken(userDetails);
@@ -49,10 +50,10 @@ public class UserServiceImpl implements UserService {
     @Override
     public User createUser(SignupRequestDTO request) {
         if (userRepository.findByUsername(request.getEmail()).isPresent()) {
-            throw new IllegalArgumentException("Email already in use please sign in ");
+            throw new ResourceAlreadyExistsException("Email already in exist please sign in ");
         }
         if (request.getPassword() == null) {
-            throw new IllegalArgumentException("password is required");
+            throw new BadRequestException("password is required");
         }
         User user = new User();
 //        user.setName(request.getName());
